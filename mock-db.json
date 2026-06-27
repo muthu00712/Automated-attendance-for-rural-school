@@ -1,0 +1,106 @@
+{
+  "users": [
+    {
+      "id": "user-teacher-1782547071270",
+      "email": "Anjalisharma@gmail.com",
+      "name": "Anjali Sharma",
+      "role": "TEACHER",
+      "passwordHash": "Muthu@123"
+    },
+    {
+      "id": "user-parent-1782547102249",
+      "email": "parent.9841735849@edutrack.org",
+      "name": "Parent of Muthu",
+      "role": "PARENT",
+      "passwordHash": "parent123"
+    },
+    {
+      "id": "user-parent-1782547160798",
+      "email": "Anandhi@gmail.com",
+      "name": "Anandhi",
+      "role": "PARENT",
+      "passwordHash": "Muthu@123"
+    },
+    {
+      "id": "user-admin-1782548595904",
+      "email": "muthu@gmail.com",
+      "name": "muthu",
+      "role": "ADMIN",
+      "passwordHash": "Muthu@123"
+    }
+  ],
+  "classes": [
+    {
+      "id": "class-5a",
+      "name": "Grade 5-A",
+      "grade": "Grade 5",
+      "section": "A"
+    },
+    {
+      "id": "class-6b",
+      "name": "Grade 6-B",
+      "grade": "Grade 6",
+      "section": "B"
+    },
+    {
+      "id": "class-7a",
+      "name": "Grade 7-A",
+      "grade": "Grade 7",
+      "section": "A"
+    }
+  ],
+  "students": [
+    {
+      "id": "student-1782547102249",
+      "name": "Muthu",
+      "rollNumber": "1",
+      "classId": "class-5a",
+      "parentId": "parent-1782547160798",
+      "status": "ACTIVE"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "teacher-1782547071270",
+      "userId": "user-teacher-1782547071270",
+      "employeeId": "EMP1",
+      "phone": "9841735849",
+      "classIds": [
+        "class-5a"
+      ]
+    }
+  ],
+  "parents": [
+    {
+      "id": "parent-1782547102249",
+      "userId": "user-parent-1782547102249",
+      "phone": "9841735849",
+      "studentId": "student-1782547102249"
+    },
+    {
+      "id": "parent-1782547160798",
+      "userId": "user-parent-1782547160798",
+      "phone": "9043680071",
+      "studentId": "student-1782547102249"
+    }
+  ],
+  "attendance": [
+    {
+      "id": "att-student-1782547102249-2026-06-27",
+      "date": "2026-06-27",
+      "status": "LATE",
+      "studentId": "student-1782547102249",
+      "markedById": "user-teacher-1782547071270",
+      "createdAt": "2026-06-27T07:58:26.322Z"
+    },
+    {
+      "id": "att-student-1782547102249-2026-06-11",
+      "date": "2026-06-11",
+      "status": "PRESENT",
+      "studentId": "student-1782547102249",
+      "markedById": "user-teacher-1782547071270",
+      "createdAt": "2026-06-27T08:00:01.659Z"
+    }
+  ],
+  "notifications": []
+}
